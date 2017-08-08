@@ -5,3 +5,9 @@ The player should have the choice between using the keyboard or a gamepad to con
 #### Design
 
 In its simplest form this could be done with a single object drawn on screen and the clear color treated as a background. An evolution of using a plane as the background would be prudent as it would be all but required for the further evolution of this project.
+
+#### Player Ship
+* Vertex Buffer
+* Index Buffer
+* Texture (reference)
+* Uniform buffer
