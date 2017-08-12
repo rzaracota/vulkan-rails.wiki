@@ -16,11 +16,3 @@ Possible hierarchy of classes: PlayerShip -> Ship -> Sprite
 * Descriptor set
 
 A sprite is the most basic object seen on the screen. Anything visible to the player would be a sprite. A ship or player ship would add movement to the sprite.
-
-###### Input
-* Keyboard
-* Gamepad
-
-Basic keyboard input will allow the player to perform flight operations in 360 degrees as well as perform game functions such as exiting. This will require at least moving in the cardinal directions with wasd or arrow keys and exiting the game with escape. The input library should update state information and leaving interpretation up to the application.
-
-Each key will be represented by an identifier and its state of up or down.
