@@ -6,7 +6,7 @@ Basic keyboard input will allow the player to perform flight operations in 360 d
 
 ###### Design
 
-We want a single management object that will allow accessing a wide variety of devices including multiple devices.
+We want a single management object that will allow accessing a wide variety of devices including multiple devices of the same type.
 
 Each key will be represented by an identifier and its state of up or down.
 
